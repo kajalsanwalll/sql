@@ -146,3 +146,19 @@ REVOKE
 eg: REVOKE UPDATE,INSERT ON products FROM sales_team;
 
 
+## Transaction Control Language
+
+deals with transaction management in the database. Transactions ensure a series of DML statements are executed successfully or not at all (Atomicity).
+
+BEGIN
+
+
+COMMIT
+
+
+ROLLBACK
+
+
+SAVEPOINT
+
+
