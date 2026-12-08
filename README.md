@@ -30,3 +30,9 @@ Terminology:
           ('Black Chai', 20.00, 'Classic', TRUE),
           ('Iced Chai', 35.00, 'Cold', FALSE),
           ('Oolong Chai', 40.00, 'Speciality', TRUE);
+
+
+## Check what is written in table
+
+SELECT * FROM chai_store;
+
