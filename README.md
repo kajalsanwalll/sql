@@ -70,4 +70,8 @@ DELETE FROM chai_store
 WHERE chai_name = 'Black Chai';
 
 
+## Entity-Relationship Diagrams
+
+<img src="/Screenshot 2026-12-08 at 8.34.04 PM.png">;
+
 
