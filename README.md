@@ -36,3 +36,7 @@ Terminology:
 
 SELECT * FROM chai_store;
 
+## check what's in table and display as some other name
+
+SELECT chai_name AS "CHAI NAME", price AS "Cost in INR" FROM chai_store;
+
