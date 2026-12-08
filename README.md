@@ -52,3 +52,8 @@ SELECT *  FROM chai_store WHERE chai_name LIKE '%Chai%';
 SELECT * FROM chai_store WHERE price <30;
 
 
+## Put in ascending or descending order
+
+SELECT * FROM chai_store ORDER BY price DESC;     
+
+
