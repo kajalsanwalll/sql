@@ -131,3 +131,18 @@ SELECT
 eg: SELECT * FROM products;
 
 
+## DCL - Data Control Language
+
+granting or revoking privileges on the database.
+
+GRANT 
+
+eg: GRANT SELECT ON products TO Kajal;
+eg2: GRANT UPDATE, INSERT ON products TO sales_team;
+
+
+REVOKE 
+
+eg: REVOKE UPDATE,INSERT ON products FROM sales_team;
+
+
