@@ -59,9 +59,15 @@ SELECT * FROM chai_store ORDER BY price DESC;
 
 ## Update things in a table 
 
-UPDATE chai_store     
+UPDATE chai_store       
 SET price = 38.00, available = TRUE     
 WHERE chai_name = 'Iced Chai';
+
+
+## Remove something in a table
+
+DELETE FROM chai_store    
+WHERE chai_name = 'Black Chai';
 
 
 
