@@ -13,22 +13,22 @@ Terminology:
 
  CREATE DATABASE chai_store_db;
 
- CREATE TABLE chai_store (
-    id SERIAL PRIMARY KEY,
-    chai_name VARCHAR(50),
-    price DECIMAL(5,2),
-    chai_type VARCHAR(100),
-    available BOOLEAN
+ CREATE TABLE chai_store (     
+    id SERIAL PRIMARY KEY,     
+    chai_name VARCHAR(50),      
+    price DECIMAL(5,2),       
+    chai_type VARCHAR(100),        
+    available BOOLEAN         
  );
 
  ## Inserting into a table using sql queries.
 
- INSERT INTO chai_store(
-    chai_name, price, chai_type, available
- ) VALUES ('Masala Chai', 30.00, 'Spiced', TRUE),
-          ('Green Chai', 25.00, 'Herbal', TRUE),
-          ('Black Chai', 20.00, 'Classic', TRUE),
-          ('Iced Chai', 35.00, 'Cold', FALSE),
+ INSERT INTO chai_store(       
+    chai_name, price, chai_type, available)      
+  VALUES ('Masala Chai', 30.00, 'Spiced', TRUE),       
+          ('Green Chai', 25.00, 'Herbal', TRUE),        
+          ('Black Chai', 20.00, 'Classic', TRUE),       
+          ('Iced Chai', 35.00, 'Cold', FALSE),        
           ('Oolong Chai', 40.00, 'Speciality', TRUE);
 
 
@@ -39,4 +39,16 @@ SELECT * FROM chai_store;
 ## check what's in table and display as some other name
 
 SELECT chai_name AS "CHAI NAME", price AS "Cost in INR" FROM chai_store;
+
+
+## Search in a table with sql
+
+
+// what all drinks have 'chai' word in them?               
+SELECT *  FROM chai_store WHERE chai_name LIKE '%Chai%';
+
+
+// drinks less than 30.00 rs?
+SELECT * FROM chai_store WHERE price <30;
+
 
