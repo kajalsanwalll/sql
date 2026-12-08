@@ -93,7 +93,13 @@ eg 2: ALTER TABLE products ALTER COLUMN price TYPE DECIMAL(12,2);
 eg 3: ALTER TABLE products DROP COLUMN category;    
 
 DROP
+
+DROP TABLE products;    
+
+
 TRUNCATE
+
+TRUNCATE TABLE products //deletes data but keeps table's structure.  
 
 
 
