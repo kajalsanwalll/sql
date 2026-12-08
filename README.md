@@ -94,12 +94,16 @@ eg 3: ALTER TABLE products DROP COLUMN category;
 
 DROP
 
-DROP TABLE products;    
+eg: DROP TABLE products;    
 
 
 TRUNCATE
 
-TRUNCATE TABLE products //deletes data but keeps table's structure.  
+eg: TRUNCATE TABLE products //deletes data but keeps table's structure.  
 
+RENAME
+
+eg: ALTER TABLE products RENAME TO inventory;      
+eg: ALTER TABLE products RENAME COLUMN name TO product_name;      
 
 
