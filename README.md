@@ -104,6 +104,30 @@ eg: TRUNCATE TABLE products //deletes data but keeps table's structure.
 RENAME
 
 eg: ALTER TABLE products RENAME TO inventory;      
-eg: ALTER TABLE products RENAME COLUMN name TO product_name;      
+eg: ALTER TABLE products RENAME COLUMN name TO product_name;   
+
+
+## DML - Data Manipulation Language
+
+Manipulation of data inside the tables.
+
+INSERT
+
+eg: INSERT INTO products(name, price, stock)        
+VALUE('Tee', 50.00, 10);
+
+UPDATE
+
+eg: UPDATE products     
+SET price = 100.00 WHERE name = 'Tee';
+
+DELETE 
+
+eg: DELETE FROM products
+WHERE name = 'Tee';
+
+SELECT
+
+eg: SELECT * FROM products;
 
 
