@@ -57,3 +57,11 @@ SELECT * FROM chai_store WHERE price <30;
 SELECT * FROM chai_store ORDER BY price DESC;     
 
 
+## Update things in a table 
+
+UPDATE chai_store     
+SET price = 38.00, available = TRUE     
+WHERE chai_name = 'Iced Chai';
+
+
+
