@@ -72,6 +72,28 @@ WHERE chai_name = 'Black Chai';
 
 ## Entity-Relationship Diagrams
 
-<img src="/Screenshot 2026-12-08 at 8.34.04 PM.png">;
+<img src="/Screenshot 2026-12-08 at 8.34.04 PM.png">
+
+
+
+## Some theory
+
+## DDL - Data Definition Language
+
+Defines or modifies database structures.
+
+CREATE
+
+eg:  CREATE DATABASE db;
+
+ALTER
+
+eg:  ALTER TABLE products ADD stock INT DEFAULT 0;     
+eg 2: ALTER TABLE products ALTER COLUMN price TYPE DECIMAL(12,2);    
+eg 3: ALTER TABLE products DROP COLUMN category;    
+
+DROP
+TRUNCATE
+
 
 
