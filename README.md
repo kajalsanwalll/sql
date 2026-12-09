@@ -170,4 +170,8 @@ VALUES('Jeans', 3000.00,6);
 -- Rollback to savepoint1, if needed --      
 ROLLBACK TO savepoint1;
 
+## Data Tranfer Objects - DTO
+
+objects or structures used to transfer data between different layers of an application,eg database and application layer.
+
 
