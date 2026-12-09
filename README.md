@@ -150,15 +150,24 @@ eg: REVOKE UPDATE,INSERT ON products FROM sales_team;
 
 deals with transaction management in the database. Transactions ensure a series of DML statements are executed successfully or not at all (Atomicity).
 
+BEGIN,COMMIT,ROLLBACK,SAVEPOINT
+
 BEGIN
 
+eg: BEGIN;    
+INSERT INTO products(name,price,stock)      
+VALUE('Jacket',3000.00,5);       
+UPDATE inventory SET stock = stock - 5      
+WHERE name = 'Jacket';       
+COMMIT;
 
-COMMIT
-
-
-ROLLBACK
-
-
-SAVEPOINT
+BEGIN;
+-- Create a Savepoint --       
+SAVEPOINT savepoint1;   
+-- Perform some operation --                
+INSERT INTO products(name,price,stock)        
+VALUES('Jeans', 3000.00,6); 
+-- Rollback to savepoint1, if needed --      
+ROLLBACK TO savepoint1;
 
 
