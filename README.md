@@ -174,4 +174,9 @@ ROLLBACK TO savepoint1;
 
 objects or structures used to transfer data between different layers of an application,eg database and application layer.
 
+## Data Query Language
+
+DQL is often considered a part of DML, specifically focusing on queries that retrieve data from the database.SELECT is the only DQL command.
+
+
 
