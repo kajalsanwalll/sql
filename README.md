@@ -188,6 +188,9 @@ key requirements for 1NF:
 * No repeating groups
 
 
-##
+key requirements for 2NF:     
+* it is in first normal form.       
+* doesnt have any non-prime attribute that is functionally dependent on any proper subset of any candidate key of the relation (lacks partial dependencies).       
+* A non-prime attribute of a relation is an attribute that is not a part of any candidate key of the relation.      
 
 
