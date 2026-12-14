@@ -194,3 +194,8 @@ key requirements for 2NF:
 * A non-prime attribute of a relation is an attribute that is not a part of any candidate key of the relation.      
 
 
+## Joins
+
+<img src="/Screenshot 2026-12-14 at 6.23.58 PM.png">
+
+
