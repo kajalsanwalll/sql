@@ -179,4 +179,15 @@ objects or structures used to transfer data between different layers of an appli
 DQL is often considered a part of DML, specifically focusing on queries that retrieve data from the database.SELECT is the only DQL command.
 
 
+## Data Normalization
+
+key requirements for 1NF:       
+* Atomicity.     
+* Unique column names      
+* Uniqueness of records       
+* No repeating groups
+
+
+##
+
 
