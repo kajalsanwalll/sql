@@ -199,3 +199,13 @@ key requirements for 2NF:
 <img src="/Screenshot 2026-12-14 at 6.23.58 PM.png">
 
 
+## Inner queries
+
+eg: SELECT customer_name        
+FROM customers     
+WHERE customer_id IN(        
+  SELECT customer_id      
+  FROM orders      
+  WHERE product_name = 'T-Shirt'       
+)
+
